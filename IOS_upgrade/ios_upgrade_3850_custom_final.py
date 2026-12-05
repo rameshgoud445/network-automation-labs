@@ -2,7 +2,8 @@
 """Single standalone Catalyst 3850 INSTALL-mode upgrade training script."""
 import os
 import ipaddress
-import select
+import subprocess
+import shutil
 import sys
 import json
 import fcntl
@@ -32,7 +33,7 @@ TARGET = '16.12.14'
 IMAGE = f'cat3k_caa-universalk9.{TARGET}.SPA.bin'
 EXPECTED_IMAGE_SIZE = 482707791  # Observed size of this exact lab image; not a checksum.
 SAFETY_MARGIN = 50 * 1024 * 1024
-REBOOT_TIMEOUT = 420
+REBOOT_TIMEOUT = 1200
 RETRY_INTERVAL = 15
 COMMANDS = [
     'show clock', 'show version', 'show inventory', 'show switch',
@@ -90,45 +91,29 @@ def version_matches(output, version):
     return bool(match and normalize_version(match.group(1)) == normalize_version(version))
 
 
-def interactive_cli(conn):
-    """Line-oriented privileged EXEC session over the existing SSH channel."""
-    require(sys.stdin.isatty(), 'Interactive maintenance requires a terminal')
-    prompt = conn.find_prompt().strip()
-    require(prompt.endswith('#'), 'Privileged EXEC prompt required')
-    print('\\nInteractive Cisco CLI. Enter commands and Cisco prompt responses normally.')
-    print('Type :resume at the device prompt to return to automation.')
-    print('Do not reload, change boot settings or delete active packages.')
-    print(prompt, end='', flush=True)
-    tail = prompt
-    while True:
-        chunk = conn.read_channel().replace('\\x00', '')
-        if chunk:
-            print(chunk, end='', flush=True)
-            tail = (tail + chunk)[-8192:]
-        require(conn.is_alive(), 'SSH disconnected during maintenance')
-        ready, _, _ = select.select([sys.stdin], [], [], 0.2)
-        if not ready:
-            continue
-        line = sys.stdin.readline()
-        require(line != '', 'Terminal input closed')
-        line = line.rstrip('\\r\\n')
-        if line == ':resume':
-            if not tail.rstrip().endswith(prompt):
-                print('\\nWait for the original privileged EXEC prompt before :resume.')
-                continue
-            print('\\nReturning to automation.')
-            return
-        conn.write_channel(line + '\\n')
-        tail = ''
+def interactive_cli():
+    """Native OpenSSH owns the terminal until the engineer types exit."""
+    require(sys.stdin.isatty() and sys.stdout.isatty(), 'Maintenance requires an interactive terminal')
+    require(shutil.which('ssh'), 'OpenSSH client not found; install openssh-client')
+    print('\nOpening separate maintenance SSH session.', flush=True)
+    print('Enter your SSH password if prompted. Use enable if necessary.', flush=True)
+    print('Use normal Cisco commands. Type exit at the EXEC prompt when finished.', flush=True)
+    print('Do not reload, change boot settings or delete active packages.', flush=True)
+    result = subprocess.run(['ssh', '-tt', '-o', 'ConnectTimeout=10',
+                             '-o', 'ServerAliveInterval=30',
+                             '-o', 'StrictHostKeyChecking=ask',
+                             f"{device['username']}@{device['host']}"])
+    require(result.returncode == 0, f'Maintenance SSH ended with status {result.returncode}; inspect device before retry')
+    print('\nMaintenance SSH closed. Returning to Python automation.', flush=True)
 
 
 def flash_status(flash):
     require(not ERROR.search(flash), 'Unable to read flash directory')
-    free = re.search(r'([\\d,]+)\\s+bytes free', flash)
+    free = re.search(r'([\d,]+)\s+bytes free', flash)
     require(free, 'Unable to identify available flash space')
     free_bytes = int(free.group(1).replace(',', ''))
-    image = re.search(r'^\\s*\\d+\\s+-\\S+\\s+([\\d,]+)\\s+.*\\s'
-                      + re.escape(IMAGE) + r'\\s*$', flash, re.M)
+    image = re.search(r'^\s*\d+\s+-\S+\s+([\d,]+)\s+.*\s'
+                      + re.escape(IMAGE) + r'\s*$', flash, re.M)
     size = int(image.group(1).replace(',', '')) if image else None
     required = EXPECTED_IMAGE_SIZE + SAFETY_MARGIN
     # Before copying, include the space needed to store the binary itself.
@@ -139,34 +124,45 @@ def flash_status(flash):
 
 def prepare_flash(conn, folder, live):
     attempt = 0
-    while True:
-        attempt += 1
-        flash = conn.send_command('dir flash:', read_timeout=90)
-        (folder / f'flash_check_{attempt}.txt').write_text(flash)
-        (folder / 'image_availability.txt').write_text(flash)
-        size, free, required = flash_status(flash)
-        logging.info('Required image: %s', IMAGE)
-        logging.info('Image status: %s', 'MISSING' if size is None else
-                     'AVAILABLE' if size == EXPECTED_IMAGE_SIZE else 'SIZE MISMATCH')
-        logging.info('Available flash: %.2f MiB; preliminary requirement: %.2f MiB',
-                     free / 1024**2, required / 1024**2)
-        if size == EXPECTED_IMAGE_SIZE and free >= required:
-            live['dir flash:'] = flash
-            validate(live, True)
-            return live
-        print('Manual maintenance required. No files will be deleted automatically.')
-        print('Example copy command (adjust source and VRF as needed):')
-        print(f'copy tftp://172.27.100.2/{IMAGE} flash: vrf Mgmt-vrf')
-        require(approve('Open interactive CLI for image copy or storage maintenance?'), 'Cancelled')
-        interactive_cli(conn)
-        require(approve('Have you completed the image copy or storage maintenance?'), 'Cancelled')
-        live = snapshot(conn, folder, f'after_maintenance_{attempt}')
-        validate(live, False)
-        require(state(live) == 'add', 'Installation state changed during maintenance; stop and rerun')
-        require(not re.search(r'cat3k_caa-\\S+\\.' + re.escape(TARGET) +
-                              r'\\.SPA\\.pkg', live['dir flash:']),
-                'Unregistered target packages detected; manual review required')
-        # Never trust the engineer confirmation alone; loop and recheck flash.
+    try:
+        while True:
+            attempt += 1
+            flash = conn.send_command('dir flash:', read_timeout=90)
+            (folder / f'flash_check_{attempt}.txt').write_text(flash)
+            (folder / 'image_availability.txt').write_text(flash)
+            size, free, required = flash_status(flash)
+            logging.info('Required image: %s', IMAGE)
+            logging.info('Image status: %s', 'MISSING' if size is None else
+                         'AVAILABLE' if size == EXPECTED_IMAGE_SIZE else 'SIZE MISMATCH')
+            logging.info('Available flash: %.2f MiB; preliminary requirement: %.2f MiB',
+                         free / 1024**2, required / 1024**2)
+            if size == EXPECTED_IMAGE_SIZE and free >= required:
+                live['dir flash:'] = flash
+                validate(live, True)
+                return conn, live
+            print('Manual maintenance required. No files will be deleted automatically.')
+            print('Example copy command (adjust source and VRF as needed):')
+            print(f'copy tftp://172.27.100.2/{IMAGE} flash: vrf Mgmt-vrf')
+            require(approve('Open interactive CLI for image copy or storage maintenance?'), 'Cancelled')
+            conn.disconnect()
+            interactive_cli()
+            require(approve('Have you completed the image copy or storage maintenance?'), 'Cancelled')
+            conn = connect(device)
+            try:
+                live = snapshot(conn, folder, f'after_maintenance_{attempt}')
+            except BaseException:
+                conn.disconnect()
+                raise
+            validate(live, False)
+            require(state(live) == 'add', 'Installation state changed during maintenance; stop and rerun')
+            require(not re.search(r'cat3k_caa-\S+\.' + re.escape(TARGET) +
+                                  r'\.SPA\.pkg', live['dir flash:']),
+                    'Unregistered target packages detected; manual review required')
+            # Never trust the engineer confirmation alone; loop and recheck flash.
+
+    except BaseException:
+        conn.disconnect()
+        raise
 
 
 def validate(data, needs_add):
@@ -217,7 +213,7 @@ def install(conn, folder, stage, command):
                     return
                 raise
             if not chunk:
-                if not conn.is_alive():
+                if not conn.remote_conn.transport.is_active():
                     require(stage == 'activate' and approved, 'Unexpected SSH loss')
                     return
                 time.sleep(0.5)
@@ -311,7 +307,7 @@ def wait_for_device(device):
 
 def main():
     print('=' * 60)
-    print('        CISCO CATALYST 3850 IOS UPGRADE AUTOMATION')
+    print('        CISCO CATALYST 3850 IOS UPGRADE AUTOMATION V3')
     print('=' * 60)
     try:
         address = ipaddress.IPv4Address(input('Enter device management IP address: ').strip())
@@ -344,7 +340,7 @@ def main():
             # Files alone cannot establish that ADD is registered.
             if re.search(r'cat3k_caa-\S+\.' + re.escape(TARGET) + r'\.SPA\.pkg', live['dir flash:']) or previous.get('stage') in ('add_started','add_complete','activate_started','commit_started'):
                 raise RuntimeError('Target files or interrupted checkpoint exist but no registered inactive target. Inspect install log/console; no automatic cleanup or retry.')
-            live = prepare_flash(conn, folder, live)
+            conn, live = prepare_flash(conn, folder, live)
             require(approve('Start ADD after reviewing pre-checks and rollback readiness?'), 'Cancelled')
             checkpoint(cp, 'add_started')
             install(conn, folder, 'add', f'install add file flash:{IMAGE}')
