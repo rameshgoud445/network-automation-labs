@@ -1,0 +1,26 @@
+2026-12-05 00:00:19,231 INFO Connected (version 2.0, client Cisco-1.25)
+2026-12-05 00:00:20,352 INFO Authentication (password) successful!
+2026-12-05 00:00:20,705 INFO Running IOS-XE: 16.12.05b | Target IOS-XE: 16.12.14
+2026-12-05 00:00:20,707 INFO pre_checks: show clock
+2026-12-05 00:00:20,801 INFO pre_checks: show version
+2026-12-05 00:00:20,920 INFO pre_checks: show inventory
+2026-12-05 00:00:21,024 INFO pre_checks: show switch
+2026-12-05 00:00:21,118 INFO pre_checks: show boot
+2026-12-05 00:00:21,238 INFO pre_checks: show install summary
+2026-12-05 00:00:29,365 INFO pre_checks: dir flash:
+2026-12-05 00:00:29,687 INFO pre_checks: show ip interface brief
+2026-12-05 00:00:29,791 INFO pre_checks: show interfaces status
+2026-12-05 00:00:29,896 INFO pre_checks: show interfaces counters errors
+2026-12-05 00:00:30,011 INFO pre_checks: show vlan brief
+2026-12-05 00:00:30,115 INFO pre_checks: show etherchannel summary
+2026-12-05 00:00:30,231 INFO pre_checks: show spanning-tree summary
+2026-12-05 00:00:30,345 INFO pre_checks: show ip route
+2026-12-05 00:00:30,439 INFO pre_checks: show ip ospf neighbor
+2026-12-05 00:00:30,545 INFO pre_checks: show ip bgp summary
+2026-12-05 00:00:30,650 INFO pre_checks: show standby brief
+2026-12-05 00:00:30,756 INFO pre_checks: show vrrp brief
+2026-12-05 00:00:30,851 INFO pre_checks: show environment all
+2026-12-05 00:00:30,956 INFO pre_checks: show logging
+2026-12-05 00:00:31,050 INFO pre_checks: show running-config
+2026-12-05 00:00:32,392 INFO pre_checks: show startup-config
+2026-12-05 00:01:59,175 ERROR Activity stopped / manual review required: 

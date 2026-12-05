@@ -1,0 +1,40 @@
+Directory of flash:/
+
+30978  -rw-          2097152   Dec 4 2026 21:56:37 +00:00  nvram_config
+30979  -rw-         85909365   Apr 1 2023 14:02:04 +00:00  logfile.txt
+30996  -rw-               76   Dec 4 2026 21:54:45 +00:00  boothelper.log
+30997  -rw-               64  Sep 15 2022 13:57:21 +00:00  private-KS1
+31008  -rw-         32798679  Feb 22 2022 02:34:35 +00:00  cat3k_caa-rpbase.16.12.05b.SPA.pkg
+30988  -rw-         19860092  Sep 22 2020 13:15:51 +00:00  cat3k_caa-guestshell.16.09.05.SPA.pkg
+31000  -rw-         30896047  Sep 22 2020 13:16:01 +00:00  cat3k_caa-rpbase.16.09.05.SPA.pkg
+30989  -rw-        373586548  Sep 22 2020 13:15:57 +00:00  cat3k_caa-rpcore.16.09.05.SPA.pkg
+30993  -rw-               76   Dec 1 2026 19:13:07 +00:00  boothelper.old
+31002  -rw-             4788  Feb 22 2022 02:36:25 +00:00  packages.conf
+31009  -rw-              616   Dec 1 2026 20:22:51 +00:00  vlan.dat
+30999  -rw-          3136124  Sep 22 2020 13:16:00 +00:00  cat3k_caa-srdriver.16.09.05.SPA.pkg
+30985  -rw-             4774  Feb 22 2022 02:36:25 +00:00  packages.conf.00-
+30982  drwx             4096   Dec 4 2026 21:54:25 +00:00  .installer
+31004  -rw-         20095616  Feb 22 2022 02:34:25 +00:00  cat3k_caa-guestshell.16.12.05b.SPA.pkg
+31005  -rw-        400747128  Feb 22 2022 02:34:31 +00:00  cat3k_caa-rpcore.16.12.05b.SPA.pkg
+31007  -rw-          3359360  Feb 22 2022 02:34:34 +00:00  cat3k_caa-srdriver.16.12.05b.SPA.pkg
+31003  -rw-             4788  Feb 22 2022 02:35:38 +00:00  cat3k_caa-universalk9.16.12.05b.SPA.conf
+31006  -rw-         23011964  Feb 22 2022 02:34:34 +00:00  cat3k_caa-webui.16.12.05b.SPA.pkg
+23235  -rw-              629   Dec 4 2026 21:54:27 +00:00  bootloader_evt_handle.log
+38721  drwx             4096  Jan 29 2020 04:15:18 +00:00  core
+46465  drwx             4096  Nov 28 2026 17:49:27 +00:00  .prst_sync
+61953  drwx             4096  Jan 29 2020 03:45:13 +00:00  .rollback_timer
+69697  drwx             4096  Jan 29 2020 03:45:16 +00:00  gs_script
+77441  drwx             4096  Feb 22 2022 02:39:35 +00:00  tech_support
+23241  -rw-           132108   Dec 4 2026 21:55:03 +00:00  memleak.tcl
+30995  -rw-               35  Nov 28 2026 16:04:02 +00:00  pnp-tech-time
+30994  drwx             4096  Jan 29 2020 04:22:20 +00:00  .dbpersist
+23243  -rw-                0   Dec 4 2026 21:56:09 +00:00  rdope_out.txt
+23244  -rw-              545   Dec 4 2026 21:56:21 +00:00  rdope.log
+23246  -rw-          2097152   Dec 4 2026 21:56:38 +00:00  nvram_config_bkup
+30980  drwx             4096  Jan 29 2020 03:59:12 +00:00  onep
+30991  -rw-         22798968  Sep 22 2020 13:16:00 +00:00  cat3k_caa-webui.16.09.05.SPA.pkg
+31001  -rw-          2302042  Jun 25 2021 18:05:18 +00:00  pp-adv-cat3k-169.1-34-47.0.0.pack
+30998  -rw-           161820  Nov 28 2026 16:04:07 +00:00  pnp-tech-discovery-summary
+30990  drwx             4096   Dec 4 2026 21:54:42 +00:00  dc_profile_dir
+
+1621966848 bytes total (511422464 bytes free)

@@ -1,0 +1,11 @@
+2026-12-05 00:49:41,238 INFO Previous checkpoint: none
+2026-12-05 00:49:44,307 ERROR Activity stopped / manual review required: TCP connection to device failed.
+
+Common causes of this problem are:
+1. Incorrect hostname or IP address.
+2. Wrong TCP port.
+3. Intermediate firewall blocking access.
+
+Device settings: cisco_xe 172.27.100.102:22
+
+

@@ -1,0 +1,30 @@
+2026-12-05 00:33:09,558 INFO Connecting to 172.27.100.102
+2026-12-05 00:33:09,568 INFO Connected (version 2.0, client Cisco-1.25)
+2026-12-05 00:33:10,672 INFO Authentication (password) successful!
+2026-12-05 00:33:11,065 INFO Running IOS-XE: 16.12.05b | Target IOS-XE: 16.12.14
+2026-12-05 00:33:11,066 INFO pre_checks: show clock
+2026-12-05 00:33:11,160 INFO pre_checks: show version
+2026-12-05 00:33:11,279 INFO pre_checks: show inventory
+2026-12-05 00:33:11,374 INFO pre_checks: show switch
+2026-12-05 00:33:11,468 INFO pre_checks: show boot
+2026-12-05 00:33:11,562 INFO pre_checks: show install summary
+2026-12-05 00:33:19,689 INFO pre_checks: dir flash:
+2026-12-05 00:33:19,911 INFO pre_checks: show ip interface brief
+2026-12-05 00:33:20,015 INFO pre_checks: show interfaces status
+2026-12-05 00:33:20,130 INFO pre_checks: show interfaces counters errors
+2026-12-05 00:33:20,246 INFO pre_checks: show vlan brief
+2026-12-05 00:33:20,341 INFO pre_checks: show etherchannel summary
+2026-12-05 00:33:20,446 INFO pre_checks: show spanning-tree summary
+2026-12-05 00:33:20,562 INFO pre_checks: show ip route
+2026-12-05 00:33:20,656 INFO pre_checks: show ip ospf neighbor
+2026-12-05 00:33:20,760 INFO pre_checks: show ip bgp summary
+2026-12-05 00:33:20,865 INFO pre_checks: show standby brief
+2026-12-05 00:33:20,959 INFO pre_checks: show vrrp brief
+2026-12-05 00:33:21,064 INFO pre_checks: show environment all
+2026-12-05 00:33:21,168 INFO pre_checks: show logging
+2026-12-05 00:33:21,262 INFO pre_checks: show running-config
+2026-12-05 00:33:22,140 INFO pre_checks: show startup-config
+2026-12-05 00:33:22,245 INFO ========== IOS IMAGE AVAILABILITY CHECK ==========
+2026-12-05 00:33:22,245 INFO Required image: flash:cat3k_caa-universalk9.16.12.14.SPA.bin
+2026-12-05 00:33:22,491 INFO IMAGE AVAILABLE IN FLASH: cat3k_caa-universalk9.16.12.14.SPA.bin
+2026-12-05 00:33:22,495 ERROR Activity stopped / manual review required: Less than 1 GiB free flash; review cleanup manually

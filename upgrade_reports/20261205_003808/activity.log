@@ -1,0 +1,36 @@
+2026-12-05 00:38:08,641 INFO Connecting to 172.27.100.102
+2026-12-05 00:38:08,651 INFO Connected (version 2.0, client Cisco-1.25)
+2026-12-05 00:38:09,791 INFO Authentication (password) successful!
+2026-12-05 00:38:10,118 INFO Running IOS-XE: 16.12.05b | Target IOS-XE: 16.12.14
+2026-12-05 00:38:10,119 INFO pre_checks: show clock
+2026-12-05 00:38:10,213 INFO pre_checks: show version
+2026-12-05 00:38:10,331 INFO pre_checks: show inventory
+2026-12-05 00:38:10,425 INFO pre_checks: show switch
+2026-12-05 00:38:10,519 INFO pre_checks: show boot
+2026-12-05 00:38:10,602 INFO pre_checks: show install summary
+2026-12-05 00:38:18,705 INFO pre_checks: dir flash:
+2026-12-05 00:38:18,850 INFO pre_checks: show ip interface brief
+2026-12-05 00:38:18,955 INFO pre_checks: show interfaces status
+2026-12-05 00:38:19,060 INFO pre_checks: show interfaces counters errors
+2026-12-05 00:38:19,176 INFO pre_checks: show vlan brief
+2026-12-05 00:38:19,270 INFO pre_checks: show etherchannel summary
+2026-12-05 00:38:19,385 INFO pre_checks: show spanning-tree summary
+2026-12-05 00:38:19,500 INFO pre_checks: show ip route
+2026-12-05 00:38:19,594 INFO pre_checks: show ip ospf neighbor
+2026-12-05 00:38:19,700 INFO pre_checks: show ip bgp summary
+2026-12-05 00:38:19,805 INFO pre_checks: show standby brief
+2026-12-05 00:38:19,910 INFO pre_checks: show vrrp brief
+2026-12-05 00:38:20,003 INFO pre_checks: show environment all
+2026-12-05 00:38:20,098 INFO pre_checks: show logging
+2026-12-05 00:38:20,192 INFO pre_checks: show running-config
+2026-12-05 00:38:21,054 INFO pre_checks: show startup-config
+2026-12-05 00:38:21,159 INFO ========== IOS IMAGE AVAILABILITY CHECK ==========
+2026-12-05 00:38:21,159 INFO Required image: flash:cat3k_caa-universalk9.16.12.14.SPA.bin
+2026-12-05 00:38:21,431 INFO IMAGE AVAILABLE IN FLASH: cat3k_caa-universalk9.16.12.14.SPA.bin
+2026-12-05 00:38:21,436 INFO Target image size: 460.35 MiB
+2026-12-05 00:38:21,436 INFO Available flash: 538.83 MiB
+2026-12-05 00:38:21,437 INFO Preliminary required flash: 510.35 MiB
+2026-12-05 00:38:21,437 INFO Preliminary storage check passed; Cisco installer must validate actual space requirements
+2026-12-05 00:38:21,438 INFO Flash storage and critical prerequisites passed
+2026-12-05 00:38:21,438 INFO Critical pre-checks passed; image integrity checksum not checked (lab workflow)
+2026-12-05 00:41:08,373 ERROR Activity stopped / manual review required: Unknown confirmation; inspect console

@@ -1,0 +1,8 @@
+2026-12-05 00:04:59,084 INFO Connecting to 172.27.100.102
+2026-12-05 00:04:59,095 INFO Connected (version 2.0, client Cisco-1.25)
+2026-12-05 00:04:59,777 ERROR Activity stopped / manual review required: 
+A paramiko SSHException occurred during connection creation:
+
+Server '172.27.100.102' not found in known_hosts
+
+

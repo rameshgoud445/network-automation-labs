@@ -1,0 +1,1172 @@
+
+======================================================================
+show clock
+======================================================================
+*23:10:59.165 UTC Fri Dec 4 2026
+
+======================================================================
+show version
+======================================================================
+Cisco IOS XE Software, Version 16.12.05b
+Cisco IOS Software [Gibraltar], Catalyst L3 Switch Software (CAT3K_CAA-UNIVERSALK9-M), Version 16.12.5b, RELEASE SOFTWARE (fc3)
+Technical Support: http://www.cisco.com/techsupport
+Copyright (c) 1986-2021 by Cisco Systems, Inc.
+Compiled Thu 25-Mar-21 13:09 by mcpre
+
+
+Cisco IOS-XE software, Copyright (c) 2005-2021 by cisco Systems, Inc.
+All rights reserved.  Certain components of Cisco IOS-XE software are
+licensed under the GNU General Public License ("GPL") Version 2.0.  The
+software code licensed under GPL Version 2.0 is free software that comes
+with ABSOLUTELY NO WARRANTY.  You can redistribute and/or modify such
+GPL code under the terms of GPL Version 2.0.  For more details, see the
+documentation or "License Notice" file accompanying the IOS-XE software,
+or the applicable URL provided on the flyer accompanying the IOS-XE
+software.
+
+
+ROM: IOS-XE ROMMON
+BOOTLDR: CAT3K_CAA Boot Loader (CAT3K_CAA-HBOOT-M) Version 4.78, RELEASE SOFTWARE (P)
+
+TBN-USA-SW2-3850 uptime is 1 hour, 15 minutes
+Uptime for this control processor is 1 hour, 17 minutes
+System returned to ROM by Power Failure or Unknown
+System image file is "flash:packages.conf"
+Last reload reason: Power Failure or Unknown
+
+
+
+This product contains cryptographic features and is subject to United
+States and local country laws governing import, export, transfer and
+use. Delivery of Cisco cryptographic products does not imply
+third-party authority to import, export, distribute or use encryption.
+Importers, exporters, distributors and users are responsible for
+compliance with U.S. and local country laws. By using this product you
+agree to comply with applicable laws and regulations. If you are unable
+to comply with U.S. and local laws, return this product immediately.
+
+A summary of U.S. laws governing Cisco cryptographic products may be found at:
+http://www.cisco.com/wwl/export/crypto/tool/stqrg.html
+
+If you require further assistance please contact us by sending email to
+export@cisco.com.
+
+
+Technology Package License Information: 
+
+------------------------------------------------------------------------------
+Technology-package                                     Technology-package
+Current                        Type                       Next reboot  
+------------------------------------------------------------------------------
+ipservicesk9        	Smart License                 	 ipservicesk9        
+None                	Subscription Smart License    	 None                          
+
+
+Smart Licensing Status: UNREGISTERED/EVAL MODE
+
+cisco WS-C3850-24P (MIPS) processor (revision L0) with 794888K/6147K bytes of memory.
+Processor board ID FOC1810X0FT
+1 Virtual Ethernet interface
+28 Gigabit Ethernet interfaces
+4 Ten Gigabit Ethernet interfaces
+2048K bytes of non-volatile configuration memory.
+4194304K bytes of physical memory.
+250456K bytes of Crash Files at crashinfo:.
+1609272K bytes of Flash at flash:.
+0K bytes of WebUI ODM Files at webui:.
+
+Base Ethernet MAC Address          : b0:00:b4:f5:ea:80
+Motherboard Assembly Number        : 73-14441-07
+Motherboard Serial Number          : FOC18095B1D
+Model Revision Number              : L0
+Motherboard Revision Number        : A0
+Model Number                       : WS-C3850-24P
+System Serial Number               : FOC1810X0FT
+
+
+Switch Ports Model              SW Version        SW Image              Mode   
+------ ----- -----              ----------        ----------            ----   
+*    1 32    WS-C3850-24P       16.12.05b         CAT3K_CAA-UNIVERSALK9 INSTALL
+
+
+Configuration register is 0x102
+
+
+======================================================================
+show inventory
+======================================================================
+NAME: "c38xx Stack", DESCR: "c38xx Stack"
+PID: WS-C3850-24P-E    , VID: V03  , SN: FOC1810X0FT
+
+NAME: "Switch 1", DESCR: "WS-C3850-24P-E"
+PID: WS-C3850-24P-E    , VID: V03  , SN: FOC1810X0FT
+
+NAME: "Switch 1 - Power Supply A", DESCR: "Switch 1 - Power Supply A"
+PID: PWR-C1-715WAC     , VID: V01  , SN: DCB1807G081
+
+
+
+======================================================================
+show switch
+======================================================================
+Switch/Stack Mac Address : b000.b4f5.ea80 - Local Mac Address
+Mac persistency wait time: Indefinite
+                                             H/W   Current
+Switch#   Role    Mac Address     Priority Version  State 
+-------------------------------------------------------------------------------------
+*1       Active   b000.b4f5.ea80     14     V03     Ready                
+
+
+
+
+======================================================================
+show boot
+======================================================================
+---------------------------
+Switch 1
+---------------------------
+Current Boot Variables:
+BOOT variable does not exist
+
+Boot Variables on next reload:
+BOOT variable = flash:packages.conf;
+Manual Boot = no
+Enable Break = no
+Boot Mode = DEVICE
+iPXE Timeout = 0
+
+======================================================================
+show install summary
+======================================================================
+[ Switch 1 ] Installed Package(s) Information:
+State (St): I - Inactive, U - Activated & Uncommitted,
+            C - Activated & Committed, D - Deactivated & Uncommitted
+--------------------------------------------------------------------------------
+Type  St   Filename/Version    
+--------------------------------------------------------------------------------
+IMG   C    16.12.05b.0.7                                                       
+
+--------------------------------------------------------------------------------
+Auto abort timer: inactive
+--------------------------------------------------------------------------------
+
+
+======================================================================
+dir flash:
+======================================================================
+Directory of flash:/
+
+30978  -rw-          2097152   Dec 4 2026 21:56:37 +00:00  nvram_config
+30979  -rw-         85909365   Apr 1 2023 14:02:04 +00:00  logfile.txt
+30996  -rw-               76   Dec 4 2026 21:54:45 +00:00  boothelper.log
+30997  -rw-               64  Sep 15 2022 13:57:21 +00:00  private-KS1
+31008  -rw-         32798679  Feb 22 2022 02:34:35 +00:00  cat3k_caa-rpbase.16.12.05b.SPA.pkg
+30988  -rw-         19860092  Sep 22 2020 13:15:51 +00:00  cat3k_caa-guestshell.16.09.05.SPA.pkg
+31000  -rw-         30896047  Sep 22 2020 13:16:01 +00:00  cat3k_caa-rpbase.16.09.05.SPA.pkg
+30989  -rw-        373586548  Sep 22 2020 13:15:57 +00:00  cat3k_caa-rpcore.16.09.05.SPA.pkg
+30993  -rw-               76   Dec 1 2026 19:13:07 +00:00  boothelper.old
+31002  -rw-             4788  Feb 22 2022 02:36:25 +00:00  packages.conf
+31009  -rw-              616   Dec 1 2026 20:22:51 +00:00  vlan.dat
+30999  -rw-          3136124  Sep 22 2020 13:16:00 +00:00  cat3k_caa-srdriver.16.09.05.SPA.pkg
+30985  -rw-             4774  Feb 22 2022 02:36:25 +00:00  packages.conf.00-
+30982  drwx             4096   Dec 4 2026 21:54:25 +00:00  .installer
+31004  -rw-         20095616  Feb 22 2022 02:34:25 +00:00  cat3k_caa-guestshell.16.12.05b.SPA.pkg
+31005  -rw-        400747128  Feb 22 2022 02:34:31 +00:00  cat3k_caa-rpcore.16.12.05b.SPA.pkg
+31007  -rw-          3359360  Feb 22 2022 02:34:34 +00:00  cat3k_caa-srdriver.16.12.05b.SPA.pkg
+31003  -rw-             4788  Feb 22 2022 02:35:38 +00:00  cat3k_caa-universalk9.16.12.05b.SPA.conf
+31006  -rw-         23011964  Feb 22 2022 02:34:34 +00:00  cat3k_caa-webui.16.12.05b.SPA.pkg
+23235  -rw-              629   Dec 4 2026 21:54:27 +00:00  bootloader_evt_handle.log
+38721  drwx             4096  Jan 29 2020 04:15:18 +00:00  core
+46465  drwx             4096  Nov 28 2026 17:49:27 +00:00  .prst_sync
+61953  drwx             4096  Jan 29 2020 03:45:13 +00:00  .rollback_timer
+69697  drwx             4096  Jan 29 2020 03:45:16 +00:00  gs_script
+77441  drwx             4096  Feb 22 2022 02:39:35 +00:00  tech_support
+23241  -rw-           132108   Dec 4 2026 21:55:03 +00:00  memleak.tcl
+30995  -rw-               35  Nov 28 2026 16:04:02 +00:00  pnp-tech-time
+30994  drwx             4096  Jan 29 2020 04:22:20 +00:00  .dbpersist
+23243  -rw-                0   Dec 4 2026 21:56:09 +00:00  rdope_out.txt
+23244  -rw-              545   Dec 4 2026 21:56:21 +00:00  rdope.log
+23246  -rw-          2097152   Dec 4 2026 21:56:38 +00:00  nvram_config_bkup
+30980  drwx             4096  Jan 29 2020 03:59:12 +00:00  onep
+30991  -rw-         22798968  Sep 22 2020 13:16:00 +00:00  cat3k_caa-webui.16.09.05.SPA.pkg
+31001  -rw-          2302042  Jun 25 2021 18:05:18 +00:00  pp-adv-cat3k-169.1-34-47.0.0.pack
+30998  -rw-           161820  Nov 28 2026 16:04:07 +00:00  pnp-tech-discovery-summary
+30990  drwx             4096   Dec 4 2026 21:54:42 +00:00  dc_profile_dir
+
+1621966848 bytes total (511422464 bytes free)
+
+======================================================================
+show ip interface brief
+======================================================================
+Interface              IP-Address      OK? Method Status                Protocol
+Vlan1                  unassigned      YES NVRAM  up                    down    
+GigabitEthernet0/0     172.27.100.102  YES NVRAM  up                    up      
+GigabitEthernet1/0/1   192.168.34.4    YES NVRAM  down                  down    
+GigabitEthernet1/0/2   unassigned      YES unset  down                  down    
+GigabitEthernet1/0/3   unassigned      YES unset  down                  down    
+GigabitEthernet1/0/4   unassigned      YES unset  down                  down    
+GigabitEthernet1/0/5   unassigned      YES unset  down                  down    
+GigabitEthernet1/0/6   unassigned      YES unset  down                  down    
+GigabitEthernet1/0/7   unassigned      YES unset  down                  down    
+GigabitEthernet1/0/8   unassigned      YES unset  down                  down    
+GigabitEthernet1/0/9   unassigned      YES unset  down                  down    
+GigabitEthernet1/0/10  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/11  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/12  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/13  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/14  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/15  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/16  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/17  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/18  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/19  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/20  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/21  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/22  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/23  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/24  unassigned      YES unset  down                  down    
+GigabitEthernet1/1/1   unassigned      YES unset  down                  down    
+GigabitEthernet1/1/2   unassigned      YES unset  down                  down    
+GigabitEthernet1/1/3   unassigned      YES unset  down                  down    
+GigabitEthernet1/1/4   unassigned      YES unset  down                  down    
+Te1/1/1                unassigned      YES unset  down                  down    
+Te1/1/2                unassigned      YES unset  down                  down    
+Te1/1/3                unassigned      YES unset  down                  down    
+Te1/1/4                unassigned      YES unset  down                  down    
+Loopback0              4.4.4.4         YES NVRAM  up                    up      
+
+======================================================================
+show interfaces status
+======================================================================
+
+Port         Name               Status       Vlan       Duplex  Speed Type
+Gi1/0/1                         notconnect   routed       auto   auto 10/100/1000BaseTX
+Gi1/0/2                         notconnect   1            auto   auto 10/100/1000BaseTX
+Gi1/0/3                         notconnect   1            auto   auto 10/100/1000BaseTX
+Gi1/0/4                         notconnect   1            auto   auto 10/100/1000BaseTX
+Gi1/0/5                         notconnect   1            auto   auto 10/100/1000BaseTX
+Gi1/0/6                         notconnect   1            auto   auto 10/100/1000BaseTX
+Gi1/0/7                         notconnect   1            auto   auto 10/100/1000BaseTX
+Gi1/0/8                         notconnect   1            auto   auto 10/100/1000BaseTX
+Gi1/0/9                         notconnect   1            auto   auto 10/100/1000BaseTX
+Gi1/0/10                        notconnect   1            auto   auto 10/100/1000BaseTX
+Gi1/0/11                        notconnect   1            auto   auto 10/100/1000BaseTX
+Gi1/0/12                        notconnect   1            auto   auto 10/100/1000BaseTX
+Gi1/0/13                        notconnect   1            auto   auto 10/100/1000BaseTX
+Gi1/0/14                        notconnect   1            auto   auto 10/100/1000BaseTX
+Gi1/0/15                        notconnect   1            auto   auto 10/100/1000BaseTX
+Gi1/0/16                        notconnect   1            auto   auto 10/100/1000BaseTX
+Gi1/0/17                        notconnect   1            auto   auto 10/100/1000BaseTX
+Gi1/0/18                        notconnect   1            auto   auto 10/100/1000BaseTX
+Gi1/0/19                        notconnect   1            auto   auto 10/100/1000BaseTX
+Gi1/0/20                        notconnect   1            auto   auto 10/100/1000BaseTX
+Gi1/0/21                        notconnect   1            auto   auto 10/100/1000BaseTX
+Gi1/0/22                        notconnect   1            auto   auto 10/100/1000BaseTX
+Gi1/0/23                        notconnect   1            auto   auto 10/100/1000BaseTX
+Gi1/0/24                        notconnect   1            auto   auto 10/100/1000BaseTX
+
+======================================================================
+show interfaces counters errors
+======================================================================
+
+Port           Align-Err     FCS-Err    Xmit-Err     Rcv-Err  UnderSize  OutDiscards 
+Gi1/0/1                0           0           0           0          0            0 
+Gi1/0/2                0           0           0           0          0            0 
+Gi1/0/3                0           0           0           0          0            0 
+Gi1/0/4                0           0           0           0          0            0 
+Gi1/0/5                0           0           0           0          0            0 
+Gi1/0/6                0           0           0           0          0            0 
+Gi1/0/7                0           0           0           0          0            0 
+Gi1/0/8                0           0           0           0          0            0 
+Gi1/0/9                0           0           0           0          0            0 
+Gi1/0/10               0           0           0           0          0            0 
+Gi1/0/11               0           0           0           0          0            0 
+Gi1/0/12               0           0           0           0          0            0 
+Gi1/0/13               0           0           0           0          0            0 
+Gi1/0/14               0           0           0           0          0            0 
+Gi1/0/15               0           0           0           0          0            0 
+Gi1/0/16               0           0           0           0          0            0 
+Gi1/0/17               0           0           0           0          0            0 
+Gi1/0/18               0           0           0           0          0            0 
+Gi1/0/19               0           0           0           0          0            0 
+Gi1/0/20               0           0           0           0          0            0 
+Gi1/0/21               0           0           0           0          0            0 
+Gi1/0/22               0           0           0           0          0            0 
+Gi1/0/23               0           0           0           0          0            0 
+Gi1/0/24               0           0           0           0          0            0 
+
+Port         Single-Col  Multi-Col   Late-Col  Excess-Col  Carri-Sen      Runts 
+Gi1/0/1               0          0          0           0          0          0 
+Gi1/0/2               0          0          0           0          0          0 
+Gi1/0/3               0          0          0           0          0          0 
+Gi1/0/4               0          0          0           0          0          0 
+Gi1/0/5               0          0          0           0          0          0 
+Gi1/0/6               0          0          0           0          0          0 
+Gi1/0/7               0          0          0           0          0          0 
+Gi1/0/8               0          0          0           0          0          0 
+Gi1/0/9               0          0          0           0          0          0 
+Gi1/0/10              0          0          0           0          0          0 
+Gi1/0/11              0          0          0           0          0          0 
+Gi1/0/12              0          0          0           0          0          0 
+Gi1/0/13              0          0          0           0          0          0 
+Gi1/0/14              0          0          0           0          0          0 
+Gi1/0/15              0          0          0           0          0          0 
+Gi1/0/16              0          0          0           0          0          0 
+Gi1/0/17              0          0          0           0          0          0 
+Gi1/0/18              0          0          0           0          0          0 
+Gi1/0/19              0          0          0           0          0          0 
+Gi1/0/20              0          0          0           0          0          0 
+Gi1/0/21              0          0          0           0          0          0 
+Gi1/0/22              0          0          0           0          0          0 
+Gi1/0/23              0          0          0           0          0          0 
+Gi1/0/24              0          0          0           0          0          0 
+
+======================================================================
+show vlan brief
+======================================================================
+
+VLAN Name                             Status    Ports
+---- -------------------------------- --------- -------------------------------
+1    default                          active    Gi1/0/2, Gi1/0/3, Gi1/0/4, Gi1/0/5, Gi1/0/6, Gi1/0/7, Gi1/0/8, Gi1/0/9, Gi1/0/10, Gi1/0/11, Gi1/0/12, Gi1/0/13, Gi1/0/14, Gi1/0/15, Gi1/0/16, Gi1/0/17, Gi1/0/18, Gi1/0/19, Gi1/0/20, Gi1/0/21, Gi1/0/22, Gi1/0/23, Gi1/0/24
+20   TECH-Team                        active    
+1002 fddi-default                     act/unsup 
+1003 token-ring-default               act/unsup 
+1004 fddinet-default                  act/unsup 
+1005 trnet-default                    act/unsup 
+
+======================================================================
+show etherchannel summary
+======================================================================
+Flags:  D - down        P - bundled in port-channel
+        I - stand-alone s - suspended
+        H - Hot-standby (LACP only)
+        R - Layer3      S - Layer2
+        U - in use      f - failed to allocate aggregator
+
+        M - not in use, minimum links not met
+        u - unsuitable for bundling
+        w - waiting to be aggregated
+        d - default port
+
+        A - formed by Auto LAG
+
+
+Number of channel-groups in use: 0
+Number of aggregators:           0
+
+Group  Port-channel  Protocol    Ports
+------+-------------+-----------+-----------------------------------------------
+
+
+======================================================================
+show spanning-tree summary
+======================================================================
+Switch is in rapid-pvst mode
+Root bridge for: none
+EtherChannel misconfig guard            is enabled
+Extended system ID                      is enabled
+Portfast Default                        is disabled
+PortFast BPDU Guard Default            is disabled
+Portfast BPDU Filter Default           is disabled
+Loopguard Default                      is disabled
+UplinkFast                              is disabled
+BackboneFast                            is disabled
+Configured Pathcost method used is short
+
+Name                   Blocking Listening Learning Forwarding STP Active
+---------------------- -------- --------- -------- ---------- ----------
+Total                        0         0        0          0          0
+
+======================================================================
+show ip route
+======================================================================
+Codes: L - local, C - connected, S - static, R - RIP, M - mobile, B - BGP
+       D - EIGRP, EX - EIGRP external, O - OSPF, IA - OSPF inter area 
+       N1 - OSPF NSSA external type 1, N2 - OSPF NSSA external type 2
+       E1 - OSPF external type 1, E2 - OSPF external type 2, m - OMP
+       n - NAT, Ni - NAT inside, No - NAT outside, Nd - NAT DIA
+       i - IS-IS, su - IS-IS summary, L1 - IS-IS level-1, L2 - IS-IS level-2
+       ia - IS-IS inter area, * - candidate default, U - per-user static route
+       H - NHRP, G - NHRP registered, g - NHRP registration summary
+       o - ODR, P - periodic downloaded static route, l - LISP
+       a - application route
+       + - replicated route, % - next hop override, p - overrides from PfR
+
+Gateway of last resort is not set
+
+      4.0.0.0/32 is subnetted, 1 subnets
+C        4.4.4.4 is directly connected, Loopback0
+
+======================================================================
+show ip ospf neighbor
+======================================================================
+
+
+======================================================================
+show ip bgp summary
+======================================================================
+% BGP not active
+
+
+======================================================================
+show standby brief
+======================================================================
+
+
+======================================================================
+show vrrp brief
+======================================================================
+Interface          Grp Pri Time  Own Pre State   Master addr     Group addr
+
+======================================================================
+show environment all
+======================================================================
+Switch 1 FAN 1 is OK
+Switch 1 FAN 2 is OK
+Switch 1 FAN 3 is OK
+FAN PS-1 is OK
+FAN PS-2 is NOT PRESENT
+Switch 1: SYSTEM TEMPERATURE is OK
+Inlet Temperature Value: 25 Degree Celsius
+Temperature State: GREEN
+Yellow Threshold : 46 Degree Celsius
+Red Threshold    : 56 Degree Celsius
+
+Hotspot Temperature Value: 45 Degree Celsius
+Temperature State: GREEN
+Yellow Threshold : 105 Degree Celsius
+Red Threshold    : 125 Degree Celsius
+SW  PID                 Serial#     Status           Sys Pwr  PoE Pwr  Watts
+--  ------------------  ----------  ---------------  -------  -------  -----
+1A  PWR-C1-715WAC       DCB1807G081  OK              Good    Good     715 
+1B  Not Present
+
+
+======================================================================
+show logging
+======================================================================
+Syslog logging: enabled (0 messages dropped, 2 messages rate-limited, 0 flushes, 0 overruns, xml disabled, filtering disabled)
+
+No Active Message Discriminator.
+
+
+
+No Inactive Message Discriminator.
+
+
+    Console logging: level debugging, 79 messages logged, xml disabled,
+                     filtering disabled
+    Monitor logging: level debugging, 0 messages logged, xml disabled,
+                     filtering disabled
+    Buffer logging:  level debugging, 79 messages logged, xml disabled,
+                    filtering disabled
+    Exception Logging: size (4096 bytes)
+    Count and timestamp logging messages: disabled
+    File logging: disabled
+    Persistent logging: disabled
+
+No active filter modules.
+
+    Trap logging: level informational, 81 message lines logged
+        Logging Source-Interface:       VRF Name:
+
+Log Buffer (102400 bytes):
+
+*Dec  4 21:56:05.454: %SMART_LIC-6-EXPORT_CONTROLLED: Usage of export controlled features is not allowed
+*Dec  4 21:56:09.209: %SMART_LIC-6-AGENT_READY: Smart Agent for Licensing is initialized
+*Dec  4 21:56:09.210: %SMART_LIC-6-AGENT_ENABLED: Smart Agent for Licensing is enabled 
+*Dec  4 21:56:09.214: %SMART_LIC-6-EXPORT_CONTROLLED: Usage of export controlled features is not allowed
+*Dec  4 21:56:09.243: %SMART_LIC-5-EVAL_START: Entering evaluation period
+*Dec  4 21:56:12.089: %SMART_LIC-6-HA_ROLE_CHANGED: Smart Agent HA role changed to Active.RA Tracing tool registry return: 0
+*Dec  4 21:56:22.583: %SPANTREE-5-EXTENDED_SYSID: Extended SysId enabled for type vlan
+*Dec  4 21:56:24.431: %LINK-3-UPDOWN: Interface Lsmpi18/3, changed state to up
+*Dec  4 21:56:24.434: %LINK-3-UPDOWN: Interface EOBC18/1, changed state to up
+*Dec  4 21:56:24.435: %LINEPROTO-5-UPDOWN: Line protocol on Interface LI-Null0, changed state to up
+*Dec  4 21:56:24.437: %LINK-3-UPDOWN: Interface GigabitEthernet0/0, changed state to down
+*Dec  4 21:56:24.437: %LINK-3-UPDOWN: Interface LIIN18/2, changed state to up
+*Dec  4 21:56:24.819: %HMANRP-6-HMAN_IOS_CHANNEL_INFO: HMAN-IOS channel event for switch 1: EMP_RELAY: Channel UP!
+*Dec  4 21:55:44.187: %STACKMGR-6-STACK_LINK_CHANGE: Switch 1 R0/0: stack_mgr: Stack port 1 on Switch 1 is nocable
+*Dec  4 21:55:44.187: %STACKMGR-6-STACK_LINK_CHANGE: Switch 1 R0/0: stack_mgr: Stack port 2 on Switch 1 is down
+*Dec  4 21:55:44.187: %STACKMGR-6-STACK_LINK_CHANGE: Switch 1 R0/0: stack_mgr: Stack port 2 on Switch 1 is nocable
+*Dec  4 21:55:44.188: %STACKMGR-4-SWITCH_ADDED: Switch 1 R0/0: stack_mgr: Switch 1 has been added to the stack.
+*Dec  4 21:55:48.326: %STACKMGR-4-SWITCH_ADDED: Switch 1 R0/0: stack_mgr: Switch 1 has been added to the stack.
+*Dec  4 21:55:50.328: %STACKMGR-4-SWITCH_ADDED: Switch 1 R0/0: stack_mgr: Switch 1 has been added to the stack.
+*Dec  4 21:55:50.329: %STACKMGR-6-ACTIVE_ELECTED: Switch 1 R0/0: stack_mgr: Switch 1 has been elected ACTIVE.
+*Dec  4 21:56:25.474: %LINEPROTO-5-UPDOWN: Line protocol on Interface Lsmpi18/3, changed state to up
+*Dec  4 21:56:25.475: %LINEPROTO-5-UPDOWN: Line protocol on Interface EOBC18/1, changed state to up
+*Dec  4 21:56:25.475: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/0, changed state to up
+*Dec  4 21:56:25.475: %LINEPROTO-5-UPDOWN: Line protocol on Interface LIIN18/2, changed state to up
+*Dec  4 21:56:27.418: %LINEPROTO-5-UPDOWN: Line protocol on Interface Vlan1, changed state to down
+*Dec  4 21:56:28.500: %SYS-7-NVRAM_INIT_WAIT_TIME: Waited 0 seconds for NVRAM to be available
+*Dec  4 21:56:28.922: %SYS-5-CONFIG_P: Configured programmatically by process MGMT VRF Process from console as vty0
+*Dec  4 21:56:28.937: %IOSXE_MGMTVRF-6-CREATE_SUCCESS_INFO: Management vrf Mgmt-vrf created with ID 1, ipv4 table-id 0x1, ipv6 table-id 0x1E000001
+*Dec  4 21:56:28.943: %SYS-5-CONFIG_P: Configured programmatically by process MGMT VRF Process from console as vty0
+*Dec  4 21:56:29.105: %CRYPTO_ENGINE-5-KEY_ADDITION: A key named TP-self-signed-4253975402 has been generated or imported by crypto config
+*Dec  4 21:56:29.428: %ONEP_BASE-6-SS_ENABLED: ONEP: Service set Base was enabled by Default
+*Dec  4 21:56:29.615: %PKI-6-TRUSTPOINT_CREATE: Trustpoint: SLA-TrustPoint created succesfully
+*Dec  4 21:56:29.622: %PKI-6-TRUSTPOINT_CREATE: Trustpoint: TP-self-signed-4253975402 created succesfully
+*Dec  4 21:56:30.749: %PKI-6-TRUSTPOOL_DOWNLOAD_SUCCESS: Trustpool Download is successful
+*Dec  4 21:56:30.997: %LINEPROTO-5-UPDOWN: Line protocol on Interface Loopback0, changed state to up
+*Dec  4 21:56:31.121: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet1/0/1, changed state to down
+*Dec  4 21:56:31.227: %OSPF-6-DFT_OPT: Protocol timers for fast convergence are Enabled.
+*Dec  4 21:56:31.353: %SYS-5-CONFIG_I: Configured from memory by console
+*Dec  4 21:56:31.624: %SYS-5-CONFIG_P: Configured programmatically by process CPP MQC QoS Policy manager from console as vty1
+*Dec  4 21:56:31.727: %LINK-3-UPDOWN: Interface GigabitEthernet0/0, changed state to up
+*Dec  4 21:56:32.763: %SYS-5-RESTART: System restarted --
+Cisco IOS Software [Gibraltar], Catalyst L3 Switch Software (CAT3K_CAA-UNIVERSALK9-M), Version 16.12.5b, RELEASE SOFTWARE (fc3)
+Technical Support: http://www.cisco.com/techsupport
+Copyright (c) 1986-2021 by Cisco Systems, Inc.
+Compiled Thu 25-Mar-21 13:09 by mcpre
+*Dec  4 21:56:32.890: %SSH-5-ENABLED: SSH 2.0 has been enabled
+*Dec  4 21:56:33.009: %EVENT_TRACE-6-ENABLE: Trace already enabled.
+*Dec  4 21:56:33.009: %EVENT_TRACE-6-ENABLE: Trace already enabled.
+*Dec  4 21:56:33.009: %EVENT_TRACE-6-ENABLE: Trace already enabled.
+*Dec  4 21:56:33.010: %EVENT_TRACE-6-ENABLE: Trace already enabled.
+*Dec  4 21:56:34.048: %LINK-3-UPDOWN: Interface GigabitEthernet1/1/1, changed state to down
+*Dec  4 21:56:34.049: %LINK-3-UPDOWN: Interface GigabitEthernet1/1/2, changed state to down
+*Dec  4 21:56:34.071: %LINK-3-UPDOWN: Interface GigabitEthernet1/1/3, changed state to down
+*Dec  4 21:56:34.075: %LINK-3-UPDOWN: Interface GigabitEthernet1/1/4, changed state to down
+*Dec  4 21:56:34.078: %LINK-3-UPDOWN: Interface TenGigabitEthernet1/1/1, changed state to down
+*Dec  4 21:56:34.079: %LINK-3-UPDOWN: Interface TenGigabitEthernet1/1/2, changed state to down
+*Dec  4 21:56:34.094: %LINK-3-UPDOWN: Interface TenGigabitEthernet1/1/3, changed state to down
+*Dec  4 21:56:34.094: %LINK-3-UPDOWN: Interface TenGigabitEthernet1/1/4, changed state to down
+*Dec  4 21:56:34.755: %LINK-3-UPDOWN: Interface Vlan1, changed state to up
+*Dec  4 21:56:35.050: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet1/1/1, changed state to down
+*Dec  4 21:56:35.050: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet1/1/2, changed state to down
+*Dec  4 21:56:35.072: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet1/1/3, changed state to down
+*Dec  4 21:56:35.076: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet1/1/4, changed state to down
+*Dec  4 21:56:35.079: %LINEPROTO-5-UPDOWN: Line protocol on Interface TenGigabitEthernet1/1/1, changed state to down
+*Dec  4 21:56:35.080: %LINEPROTO-5-UPDOWN: Line protocol on Interface TenGigabitEthernet1/1/2, changed state to down
+*Dec  4 21:56:35.100: %LINEPROTO-5-UPDOWN: Line protocol on Interface TenGigabitEthernet1/1/3, changed state to down
+*Dec  4 21:56:35.101: %LINEPROTO-5-UPDOWN: Line protocol on Interface TenGigabitEthernet1/1/4, changed state to down
+*Dec  4 21:56:35.139: %CRYPTO_ENGINE-5-KEY_ADDITION: A key named TP-self-signed-4253975402.server has been generated or imported by crypto-engine
+*Dec  4 21:56:38.644: %PNP-6-PNP_DISCOVERY_STOPPED: PnP Discovery stopped (Startup Config Present)
+*Dec  4 21:56:41.693: %SYS-5-CONFIG_P: Configured programmatically by process EPM CREATE DEFAULT CWA URL ACL from console as console
+*Dec  4 21:56:42.771: %PKI-2-NON_AUTHORITATIVE_CLOCK: PKI functions can not be initialized until an authoritative time source, like NTP, can be obtained.
+*Dec  4 21:56:42.794: %PKI-6-TRUSTPOINT_CREATE: Trustpoint: CISCO_IDEVID_SUDI created succesfully
+*Dec  4 21:56:42.837: %CRYPTO_ENGINE-5-KEY_ADDITION: A key named CISCO_IDEVID_SUDI has been generated or imported by pki-sudi
+*Dec  4 21:56:42.962: %PKI-6-TRUSTPOINT_CREATE: Trustpoint: CISCO_IDEVID_SUDI0 created succesfully
+*Dec  4 21:57:03.794: %SMART_LIC-6-EXPORT_CONTROLLED: Usage of export controlled features is not allowed
+*Dec  4 21:57:03.794: %CALL_HOME-6-CALL_HOME_ENABLED: Call-home is enabled by Smart Agent for Licensing.
+*Dec  4 22:10:42.270: %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: admin] [Source: 172.27.100.18] [localport: 22] at 22:10:42 UTC Fri Dec 4 2026
+*Dec  4 22:25:59.409: %SYS-6-TTY_EXPIRE_TIMER: (exec timer expired, tty 2 (172.27.100.18)), user admin
+*Dec  4 22:25:59.409: %SYS-6-LOGOUT: User admin has exited tty session 2(172.27.100.18)
+*Dec  4 23:10:19.372: %SSH-3-NO_MATCH: No matching kex algorithm found: client curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,sntrup761x25519-sha512@openssh.com,diffie-hellman-group-exchange-sha256,diffie-hellman-group16-sha512,diffie-hellman-group18-sha512,diffie-hellman-group14-sha256,ext-info-c,kex-strict-c-v00@openssh.com server diffie-hellman-group-exchange-sha1,diffie-hellman-group14-sha1
+*Dec  4 23:10:25.084: %SSH-3-NO_MATCH: No matching kex algorithm found: client curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,sntrup761x25519-sha512@openssh.com,diffie-hellman-group-exchange-sha256,diffie-hellman-group16-sha512,diffie-hellman-group18-sha512,diffie-hellman-group14-sha256,ext-info-c,kex-strict-c-v00@openssh.com server diffie-hellman-group-exchange-sha1,diffie-hellman-group14-sha1
+*Dec  4 23:10:58.739: %SEC_LOGIN-5-LOGIN_SUCCESS: Login Success [user: admin] [Source: 172.27.100.50] [localport: 22] at 23:10:58 UTC Fri Dec 4 2026
+
+======================================================================
+show running-config
+======================================================================
+Building configuration...
+
+Current configuration : 9450 bytes
+!
+! Last configuration change at 21:56:41 UTC Fri Dec 4 2026
+!
+version 16.12
+no service pad
+service timestamps debug datetime msec
+service timestamps log datetime msec
+service call-home
+platform punt-keepalive disable-kernel-core
+!
+hostname TBN-USA-SW2-3850
+!
+!
+vrf definition Mgmt-vrf
+ !
+ address-family ipv4
+ exit-address-family
+ !
+ address-family ipv6
+ exit-address-family
+!
+!
+no aaa new-model
+switch 1 provision ws-c3850-24p
+!
+!
+!
+!
+call-home
+ ! If contact email address in call-home is configured as sch-smart-licensing@cisco.com
+ ! the email address configured in Cisco Smart License Portal will be used as contact email address to send SCH notifications.
+ contact-email-addr sch-smart-licensing@cisco.com
+ profile "CiscoTAC-1"
+  active
+  destination transport-method http
+  no destination transport-method email
+ip routing
+!
+!
+!
+!
+!
+ip domain name tungabadranetworks.local
+!
+!
+!
+login on-success log
+ipv6 unicast-routing
+!
+!
+!
+!
+!
+!
+!
+no device-tracking logging theft
+!
+crypto pki trustpoint SLA-TrustPoint
+ enrollment pkcs12
+ revocation-check crl
+!
+crypto pki trustpoint TP-self-signed-4253975402
+ enrollment selfsigned
+ subject-name cn=IOS-Self-Signed-Certificate-4253975402
+ revocation-check none
+ rsakeypair TP-self-signed-4253975402
+!
+!
+crypto pki certificate chain SLA-TrustPoint
+ certificate ca 01
+  30820321 30820209 A0030201 02020101 300D0609 2A864886 F70D0101 0B050030 
+  32310E30 0C060355 040A1305 43697363 6F312030 1E060355 04031317 43697363 
+  6F204C69 63656E73 696E6720 526F6F74 20434130 1E170D31 33303533 30313934 
+  3834375A 170D3338 30353330 31393438 34375A30 32310E30 0C060355 040A1305 
+  43697363 6F312030 1E060355 04031317 43697363 6F204C69 63656E73 696E6720 
+  526F6F74 20434130 82012230 0D06092A 864886F7 0D010101 05000382 010F0030 
+  82010A02 82010100 A6BCBD96 131E05F7 145EA72C 2CD686E6 17222EA1 F1EFF64D 
+  CBB4C798 212AA147 C655D8D7 9471380D 8711441E 1AAF071A 9CAE6388 8A38E520 
+  1C394D78 462EF239 C659F715 B98C0A59 5BBB5CBD 0CFEBEA3 700A8BF7 D8F256EE 
+  4AA4E80D DB6FD1C9 60B1FD18 FFC69C96 6FA68957 A2617DE7 104FDC5F EA2956AC 
+  7390A3EB 2B5436AD C847A2C5 DAB553EB 69A9A535 58E9F3E3 C0BD23CF 58BD7188 
+  68E69491 20F320E7 948E71D7 AE3BCC84 F10684C7 4BC8E00F 539BA42B 42C68BB7 
+  C7479096 B4CB2D62 EA2F505D C7B062A4 6811D95B E8250FC4 5D5D5FB8 8F27D191 
+  C55F0D76 61F9A4CD 3D992327 A8BB03BD 4E6D7069 7CBADF8B DF5F4368 95135E44 
+  DFC7C6CF 04DD7FD1 02030100 01A34230 40300E06 03551D0F 0101FF04 04030201 
+  06300F06 03551D13 0101FF04 05300301 01FF301D 0603551D 0E041604 1449DC85 
+  4B3D31E5 1B3E6A17 606AF333 3D3B4C73 E8300D06 092A8648 86F70D01 010B0500 
+  03820101 00507F24 D3932A66 86025D9F E838AE5C 6D4DF6B0 49631C78 240DA905 
+  604EDCDE FF4FED2B 77FC460E CD636FDB DD44681E 3A5673AB 9093D3B1 6C9E3D8B 
+  D98987BF E40CBD9E 1AECA0C2 2189BB5C 8FA85686 CD98B646 5575B146 8DFC66A8 
+  467A3DF4 4D565700 6ADF0F0D CF835015 3C04FF7C 21E878AC 11BA9CD2 55A9232C 
+  7CA7B7E6 C1AF74F6 152E99B7 B1FCF9BB E973DE7F 5BDDEB86 C71E3B49 1765308B 
+  5FB0DA06 B92AFE7F 494E8A9E 07B85737 F3A58BE1 1A48A229 C37C1E69 39F08678 
+  80DDCD16 D6BACECA EEBC7CF9 8428787B 35202CDC 60E4616A B623CDBD 230E3AFB 
+  418616A9 4093E049 4D10AB75 27E86F73 932E35B5 8862FDAE 0275156F 719BB2F0 
+  D697DF7F 28
+  	quit
+crypto pki certificate chain TP-self-signed-4253975402
+ certificate self-signed 01
+  30820330 30820218 A0030201 02020101 300D0609 2A864886 F70D0101 05050030 
+  31312F30 2D060355 04031326 494F532D 53656C66 2D536967 6E65642D 43657274 
+  69666963 6174652D 34323533 39373534 3032301E 170D3236 31313238 31363033 
+  34315A17 0D333030 31303130 30303030 305A3031 312F302D 06035504 03132649 
+  4F532D53 656C662D 5369676E 65642D43 65727469 66696361 74652D34 32353339 
+  37353430 32308201 22300D06 092A8648 86F70D01 01010500 0382010F 00308201 
+  0A028201 010089E7 E48EE08C F9F3D1D0 A78D268F D18B3123 D29E066E E406EA9F 
+  4DED740A 12DE2F1E 74DA7F4F 2FBA89B4 5E53B16B 5FCB3CD6 CE899404 196EA5FA 
+  F491E389 B415E937 E09C91CA 1E9A6894 1F247B2A 9DAFA1DF B3051B6F 8B41E043 
+  5E4F1134 4ADB3006 49D34C26 FA34C193 65F2F5B9 E1BC8A1D 366272EB A51A396C 
+  011A8DDE 44A3B0B4 E3853F9E C93D8455 384BD89B 64971428 BE341132 95986798 
+  83C84546 236C8D5E 268F527B 97702EA5 CA638E33 07E8330A 44AF9B8D 8995841C 
+  23A1058A E16096E0 D301D352 E8387485 5080EF21 725D629A A63ECD0D 5B57DA97 
+  B1078A26 5CE6682D 80A58E6A 62655D18 517A57CE F4EF4A04 5869EC76 DAAB5E99 
+  A9E467C0 92170203 010001A3 53305130 0F060355 1D130101 FF040530 030101FF 
+  301F0603 551D2304 18301680 149E48F6 06264AB7 F6430387 37DB0032 6C9E33E1 
+  46301D06 03551D0E 04160414 9E48F606 264AB7F6 43038737 DB00326C 9E33E146 
+  300D0609 2A864886 F70D0101 05050003 82010100 4FF4A94B 07493F3F D1C0E32E 
+  04298023 0140EF43 7F9FFA79 15339314 3605579D 0A46D009 DE1A2CE3 47CAC9C2 
+  A09DAEEF 7BE357FA DAD4250B F14A19D7 9DF87ECE E2206CFD AA5A21B0 1157AB9A 
+  9FA10FAA E106DFDC C917D58C AD13C95F 40CB3B35 4D4F4293 65F038D1 3BB8D7E8 
+  639481BC 78D45BA9 25CFBDD8 E3A7B93E ED03A6F2 377C6726 5E594C34 232F14C0 
+  5B00AB5B FA986AAF 48D49149 40C68004 1740E407 409FDB9A 3BF72F1C 8E3E3213 
+  3C2FD9D4 B93ECE42 F98A5C90 887F1EE7 1C477DE2 72BD5C7B 89D578E5 66FE1D6B 
+  0A23197D CBEE692C 47A1BB7E 1AB28FB4 9C8A9D98 34F83F9B 68D016DC 6B66C34D 
+  8398193D 22F816B5 02E7710B A3AEEB4F 59209941
+  	quit
+!
+crypto pki certificate pool
+ cabundle nvram:ios_core.p7b
+!
+!
+license boot level ipservicesk9
+!
+!
+diagnostic bootup level minimal
+!
+spanning-tree mode rapid-pvst
+spanning-tree extend system-id
+memory free low-watermark processor 79475
+!
+username admin privilege 15 secret 9 $9$BFbhUdxRAKwPWE$Rw6dJ0aujr8CpxWTq0HWljAf85lT5cCR4aZVy4YCgBM
+!
+redundancy
+ mode sso
+!
+!
+!
+!
+!
+transceiver type all
+ monitoring
+!
+!
+class-map match-any system-cpp-police-topology-control
+  description Topology control
+class-map match-any system-cpp-police-sw-forward
+  description Sw forwarding, L2 LVX data, LOGGING
+class-map match-any system-cpp-default
+  description EWLC control, EWLC data, Inter FED 
+class-map match-any system-cpp-police-sys-data
+  description Learning cache ovfl, High Rate App, Exception, EGR Exception, NFL SAMPLED DATA, RPF Failed
+class-map match-any system-cpp-police-punt-webauth
+  description Punt Webauth
+class-map match-any system-cpp-police-l2lvx-control
+  description L2 LVX control packets
+class-map match-any system-cpp-police-forus
+  description Forus Address resolution and Forus traffic
+class-map match-any system-cpp-police-multicast-end-station
+  description MCAST END STATION
+class-map match-any system-cpp-police-multicast
+  description Transit Traffic and MCAST Data
+class-map match-any system-cpp-police-l2-control
+  description L2 control
+class-map match-any system-cpp-police-dot1x-auth
+  description DOT1X Auth
+class-map match-any system-cpp-police-data
+  description ICMP redirect, ICMP_GEN and BROADCAST
+class-map match-any system-cpp-police-stackwise-virt-control
+  description Stackwise Virtual
+class-map match-any non-client-nrt-class
+class-map match-any system-cpp-police-routing-control
+  description Routing control and Low Latency
+class-map match-any system-cpp-police-protocol-snooping
+  description Protocol snooping
+class-map match-any system-cpp-police-dhcp-snooping
+  description DHCP snooping
+class-map match-any system-cpp-police-system-critical
+  description System Critical and Gold Pkt
+!
+policy-map system-cpp-policy
+!
+! 
+!
+!
+!
+!
+!
+!
+!
+!
+!
+interface Loopback0
+ ip address 4.4.4.4 255.255.255.255
+!
+interface GigabitEthernet0/0
+ description DEDICATED-MANAGEMENT
+ vrf forwarding Mgmt-vrf
+ ip dhcp client client-id ascii FOC1810X0FT
+ ip address 172.27.100.102 255.255.255.0
+ negotiation auto
+ ipv6 address autoconfig
+ ipv6 enable
+ ipv6 nd autoconfig default-route
+ ipv6 dhcp client request vendor
+!
+interface GigabitEthernet1/0/1
+ no switchport
+ ip address 192.168.34.4 255.255.255.0
+!
+interface GigabitEthernet1/0/2
+!
+interface GigabitEthernet1/0/3
+!
+interface GigabitEthernet1/0/4
+!
+interface GigabitEthernet1/0/5
+!
+interface GigabitEthernet1/0/6
+!
+interface GigabitEthernet1/0/7
+!
+interface GigabitEthernet1/0/8
+!
+interface GigabitEthernet1/0/9
+!
+interface GigabitEthernet1/0/10
+!
+interface GigabitEthernet1/0/11
+!
+interface GigabitEthernet1/0/12
+!
+interface GigabitEthernet1/0/13
+!
+interface GigabitEthernet1/0/14
+!
+interface GigabitEthernet1/0/15
+!
+interface GigabitEthernet1/0/16
+!
+interface GigabitEthernet1/0/17
+!
+interface GigabitEthernet1/0/18
+!
+interface GigabitEthernet1/0/19
+!
+interface GigabitEthernet1/0/20
+!
+interface GigabitEthernet1/0/21
+!
+interface GigabitEthernet1/0/22
+!
+interface GigabitEthernet1/0/23
+!
+interface GigabitEthernet1/0/24
+!
+interface GigabitEthernet1/1/1
+!
+interface GigabitEthernet1/1/2
+!
+interface GigabitEthernet1/1/3
+!
+interface GigabitEthernet1/1/4
+!
+interface TenGigabitEthernet1/1/1
+!
+interface TenGigabitEthernet1/1/2
+!
+interface TenGigabitEthernet1/1/3
+!
+interface TenGigabitEthernet1/1/4
+!
+interface Vlan1
+ no ip address
+!
+router ospf 110
+ area 10 stub
+ network 4.4.4.4 0.0.0.0 area 10
+ network 192.168.34.0 0.0.0.255 area 10
+!
+ip forward-protocol nd
+ip http server
+ip http authentication local
+ip http secure-server
+ip http client source-interface GigabitEthernet0/0
+ip route vrf Mgmt-vrf 0.0.0.0 0.0.0.0 172.27.100.254
+ip ssh time-out 60
+ip ssh version 2
+!
+!
+!
+!
+!
+!
+control-plane
+ service-policy input system-cpp-policy
+!
+!
+line con 0
+ exec-timeout 0 0
+ stopbits 1
+line aux 0
+ stopbits 1
+line vty 0 4
+ exec-timeout 15 0
+ login local
+ transport input ssh
+line vty 5 15
+ exec-timeout 15 0
+ login local
+ transport input ssh
+!
+!
+!
+!
+!
+!
+!
+end
+
+
+======================================================================
+show startup-config
+======================================================================
+Using 5675 out of 2097152 bytes
+!
+! Last configuration change at 18:24:48 UTC Wed Dec 2 2026
+!
+version 16.12
+no service pad
+service timestamps debug datetime msec
+service timestamps log datetime msec
+service call-home
+platform punt-keepalive disable-kernel-core
+!
+hostname TBN-USA-SW2-3850
+!
+!
+vrf definition Mgmt-vrf
+ !
+ address-family ipv4
+ exit-address-family
+ !
+ address-family ipv6
+ exit-address-family
+!
+!
+no aaa new-model
+switch 1 provision ws-c3850-24p
+!
+!
+!
+!
+call-home
+ ! If contact email address in call-home is configured as sch-smart-licensing@cisco.com
+ ! the email address configured in Cisco Smart License Portal will be used as contact email address to send SCH notifications.
+ contact-email-addr sch-smart-licensing@cisco.com
+ profile "CiscoTAC-1"
+  active
+  destination transport-method http
+  no destination transport-method email
+ip routing
+!
+!
+!
+!
+!
+ip domain name tungabadranetworks.local
+!
+!
+!
+login on-success log
+ipv6 unicast-routing
+!
+!
+!
+!
+!
+!
+!
+no device-tracking logging theft
+!
+crypto pki trustpoint SLA-TrustPoint
+ enrollment pkcs12
+ revocation-check crl
+!
+crypto pki trustpoint TP-self-signed-4253975402
+ enrollment selfsigned
+ subject-name cn=IOS-Self-Signed-Certificate-4253975402
+ revocation-check none
+ rsakeypair TP-self-signed-4253975402
+!
+!
+crypto pki certificate chain SLA-TrustPoint
+ certificate ca 01 nvram:CiscoLicensi#1CA.cer
+crypto pki certificate chain TP-self-signed-4253975402
+ certificate self-signed 01 nvram:IOS-Self-Sig#2.cer
+!
+crypto pki certificate pool
+ cabundle nvram:ios_core.p7b
+!
+!
+license boot level ipservicesk9
+!
+!
+diagnostic bootup level minimal
+!
+spanning-tree mode rapid-pvst
+spanning-tree extend system-id
+memory free low-watermark processor 79475
+!
+username admin privilege 15 secret 9 $9$BFbhUdxRAKwPWE$Rw6dJ0aujr8CpxWTq0HWljAf85lT5cCR4aZVy4YCgBM
+!
+redundancy
+ mode sso
+!
+!
+!
+!
+!
+transceiver type all
+ monitoring
+!
+!
+class-map match-any system-cpp-police-topology-control
+  description Topology control
+class-map match-any system-cpp-police-sw-forward
+  description Sw forwarding, L2 LVX data, LOGGING
+class-map match-any system-cpp-default
+  description EWLC control, EWLC data, Inter FED 
+class-map match-any system-cpp-police-sys-data
+  description Learning cache ovfl, High Rate App, Exception, EGR Exception, NFL SAMPLED DATA, RPF Failed
+class-map match-any system-cpp-police-punt-webauth
+  description Punt Webauth
+class-map match-any system-cpp-police-l2lvx-control
+  description L2 LVX control packets
+class-map match-any system-cpp-police-forus
+  description Forus Address resolution and Forus traffic
+class-map match-any system-cpp-police-multicast-end-station
+  description MCAST END STATION
+class-map match-any system-cpp-police-multicast
+  description Transit Traffic and MCAST Data
+class-map match-any system-cpp-police-l2-control
+  description L2 control
+class-map match-any system-cpp-police-dot1x-auth
+  description DOT1X Auth
+class-map match-any system-cpp-police-data
+  description ICMP redirect, ICMP_GEN and BROADCAST
+class-map match-any system-cpp-police-stackwise-virt-control
+  description Stackwise Virtual
+class-map match-any non-client-nrt-class
+class-map match-any system-cpp-police-routing-control
+  description Routing control and Low Latency
+class-map match-any system-cpp-police-protocol-snooping
+  description Protocol snooping
+class-map match-any system-cpp-police-dhcp-snooping
+  description DHCP snooping
+class-map match-any system-cpp-police-system-critical
+  description System Critical and Gold Pkt
+!
+policy-map system-cpp-policy
+!
+! 
+!
+!
+!
+!
+!
+!
+!
+!
+!
+interface Loopback0
+ ip address 4.4.4.4 255.255.255.255
+!
+interface GigabitEthernet0/0
+ description DEDICATED-MANAGEMENT
+ vrf forwarding Mgmt-vrf
+ ip dhcp client client-id ascii FOC1810X0FT
+ ip address 172.27.100.102 255.255.255.0
+ negotiation auto
+ ipv6 address autoconfig
+ ipv6 enable
+ ipv6 nd autoconfig default-route
+ ipv6 dhcp client request vendor
+!
+interface GigabitEthernet1/0/1
+ no switchport
+ ip address 192.168.34.4 255.255.255.0
+!
+interface GigabitEthernet1/0/2
+!
+interface GigabitEthernet1/0/3
+!
+interface GigabitEthernet1/0/4
+!
+interface GigabitEthernet1/0/5
+!
+interface GigabitEthernet1/0/6
+!
+interface GigabitEthernet1/0/7
+!
+interface GigabitEthernet1/0/8
+!
+interface GigabitEthernet1/0/9
+!
+interface GigabitEthernet1/0/10
+!
+interface GigabitEthernet1/0/11
+!
+interface GigabitEthernet1/0/12
+!
+interface GigabitEthernet1/0/13
+!
+interface GigabitEthernet1/0/14
+!
+interface GigabitEthernet1/0/15
+!
+interface GigabitEthernet1/0/16
+!
+interface GigabitEthernet1/0/17
+!
+interface GigabitEthernet1/0/18
+!
+interface GigabitEthernet1/0/19
+!
+interface GigabitEthernet1/0/20
+!
+interface GigabitEthernet1/0/21
+!
+interface GigabitEthernet1/0/22
+!
+interface GigabitEthernet1/0/23
+!
+interface GigabitEthernet1/0/24
+!
+interface GigabitEthernet1/1/1
+!
+interface GigabitEthernet1/1/2
+!
+interface GigabitEthernet1/1/3
+!
+interface GigabitEthernet1/1/4
+!
+interface TenGigabitEthernet1/1/1
+!
+interface TenGigabitEthernet1/1/2
+!
+interface TenGigabitEthernet1/1/3
+!
+interface TenGigabitEthernet1/1/4
+!
+interface Vlan1
+ no ip address
+!
+router ospf 110
+ area 10 stub
+ network 4.4.4.4 0.0.0.0 area 10
+ network 192.168.34.0 0.0.0.255 area 10
+!
+ip forward-protocol nd
+ip http server
+ip http authentication local
+ip http secure-server
+ip http client source-interface GigabitEthernet0/0
+ip route vrf Mgmt-vrf 0.0.0.0 0.0.0.0 172.27.100.254
+ip ssh time-out 60
+ip ssh version 2
+!
+!
+!
+!
+!
+!
+control-plane
+ service-policy input system-cpp-policy
+!
+!
+line con 0
+ exec-timeout 0 0
+ stopbits 1
+line aux 0
+ stopbits 1
+line vty 0 4
+ exec-timeout 15 0
+ login local
+ transport input ssh
+line vty 5 15
+ exec-timeout 15 0
+ login local
+ transport input ssh
+!
+!
+!
+!
+!
+!
+!
+end
+

@@ -1,0 +1,66 @@
+2026-12-05 00:56:21,210 INFO Previous checkpoint: complete
+2026-12-05 00:56:21,220 INFO Connected (version 2.0, client Cisco-1.25)
+2026-12-05 00:56:22,032 INFO Authentication (password) successful!
+2026-12-05 00:56:22,262 INFO pre_checks: show clock
+2026-12-05 00:56:22,356 INFO pre_checks: show version
+2026-12-05 00:56:22,501 INFO pre_checks: show inventory
+2026-12-05 00:56:22,595 INFO pre_checks: show switch
+2026-12-05 00:56:22,678 INFO pre_checks: show boot
+2026-12-05 00:56:22,761 INFO pre_checks: show install summary
+2026-12-05 00:56:30,862 INFO pre_checks: dir flash:
+2026-12-05 00:56:31,107 INFO pre_checks: show ip interface brief
+2026-12-05 00:56:31,222 INFO pre_checks: show interfaces status
+2026-12-05 00:56:31,326 INFO pre_checks: show interfaces counters errors
+2026-12-05 00:56:31,441 INFO pre_checks: show vlan brief
+2026-12-05 00:56:31,535 INFO pre_checks: show etherchannel summary
+2026-12-05 00:56:31,650 INFO pre_checks: show spanning-tree summary
+2026-12-05 00:56:31,756 INFO pre_checks: show ip route
+2026-12-05 00:56:31,849 INFO pre_checks: show ip ospf neighbor
+2026-12-05 00:56:31,954 INFO pre_checks: show ip bgp summary
+2026-12-05 00:56:32,058 INFO pre_checks: show standby brief
+2026-12-05 00:56:32,162 INFO pre_checks: show vrrp brief
+2026-12-05 00:56:32,256 INFO pre_checks: show environment all
+2026-12-05 00:56:32,360 INFO pre_checks: show logging
+2026-12-05 00:56:32,456 INFO pre_checks: show running-config
+2026-12-05 00:56:33,369 INFO pre_checks: show startup-config
+2026-12-05 00:56:44,953 INFO Live recovery stage: done
+2026-12-05 00:56:44,954 INFO post_checks: show clock
+2026-12-05 00:56:45,047 INFO post_checks: show version
+2026-12-05 00:56:45,165 INFO post_checks: show inventory
+2026-12-05 00:56:45,258 INFO post_checks: show switch
+2026-12-05 00:56:45,351 INFO post_checks: show boot
+2026-12-05 00:56:45,444 INFO post_checks: show install summary
+2026-12-05 00:56:53,574 INFO post_checks: dir flash:
+2026-12-05 00:56:53,844 INFO post_checks: show ip interface brief
+2026-12-05 00:56:53,958 INFO post_checks: show interfaces status
+2026-12-05 00:56:54,062 INFO post_checks: show interfaces counters errors
+2026-12-05 00:56:54,177 INFO post_checks: show vlan brief
+2026-12-05 00:56:54,270 INFO post_checks: show etherchannel summary
+2026-12-05 00:56:54,384 INFO post_checks: show spanning-tree summary
+2026-12-05 00:56:54,498 INFO post_checks: show ip route
+2026-12-05 00:56:54,591 INFO post_checks: show ip ospf neighbor
+2026-12-05 00:56:54,694 INFO post_checks: show ip bgp summary
+2026-12-05 00:56:54,798 INFO post_checks: show standby brief
+2026-12-05 00:56:54,901 INFO post_checks: show vrrp brief
+2026-12-05 00:56:54,994 INFO post_checks: show environment all
+2026-12-05 00:56:55,097 INFO post_checks: show logging
+2026-12-05 00:56:55,202 INFO post_checks: show running-config
+2026-12-05 00:56:56,063 INFO post_checks: show startup-config
+2026-12-05 00:56:56,219 INFO 
+============================================================
+                 IOS UPGRADE STATUS
+============================================================
+Hostname          : TBN-USA-SW2-3850
+Management IP     : 172.27.100.102
+Current Version   : 16.12.14
+Target Version    : 16.12.14
+Installation Mode : INSTALL
+Package Status    : Activated & Committed
+Upgrade Status    : SKIPPED
+
+Device is already running the target IOS version 16.12.14.
+The installation is successfully committed.
+No further upgrade or reload is required.
+IOS version and commit verification completed successfully.
+Review operational pre/post differences separately.
+============================================================

@@ -1,0 +1,49 @@
+2026-12-05 00:53:44,823 INFO Previous checkpoint: none
+2026-12-05 00:53:46,833 INFO Connected (version 2.0, client Cisco-1.25)
+2026-12-05 00:53:47,642 INFO Authentication (password) successful!
+2026-12-05 00:53:47,883 INFO pre_checks: show clock
+2026-12-05 00:53:47,977 INFO pre_checks: show version
+2026-12-05 00:53:48,096 INFO pre_checks: show inventory
+2026-12-05 00:53:48,200 INFO pre_checks: show switch
+2026-12-05 00:53:48,294 INFO pre_checks: show boot
+2026-12-05 00:53:48,413 INFO pre_checks: show install summary
+2026-12-05 00:53:56,542 INFO pre_checks: dir flash:
+2026-12-05 00:53:56,687 INFO pre_checks: show ip interface brief
+2026-12-05 00:53:56,792 INFO pre_checks: show interfaces status
+2026-12-05 00:53:56,896 INFO pre_checks: show interfaces counters errors
+2026-12-05 00:53:57,011 INFO pre_checks: show vlan brief
+2026-12-05 00:53:57,115 INFO pre_checks: show etherchannel summary
+2026-12-05 00:53:57,220 INFO pre_checks: show spanning-tree summary
+2026-12-05 00:53:57,335 INFO pre_checks: show ip route
+2026-12-05 00:53:57,429 INFO pre_checks: show ip ospf neighbor
+2026-12-05 00:53:57,533 INFO pre_checks: show ip bgp summary
+2026-12-05 00:53:57,637 INFO pre_checks: show standby brief
+2026-12-05 00:53:57,740 INFO pre_checks: show vrrp brief
+2026-12-05 00:53:57,834 INFO pre_checks: show environment all
+2026-12-05 00:53:57,938 INFO pre_checks: show logging
+2026-12-05 00:53:58,032 INFO pre_checks: show running-config
+2026-12-05 00:53:59,375 INFO pre_checks: show startup-config
+2026-12-05 00:54:10,988 INFO Live recovery stage: done
+2026-12-05 00:54:10,989 INFO post_checks: show clock
+2026-12-05 00:54:11,082 INFO post_checks: show version
+2026-12-05 00:54:11,226 INFO post_checks: show inventory
+2026-12-05 00:54:11,330 INFO post_checks: show switch
+2026-12-05 00:54:11,423 INFO post_checks: show boot
+2026-12-05 00:54:11,517 INFO post_checks: show install summary
+2026-12-05 00:54:19,668 INFO post_checks: dir flash:
+2026-12-05 00:54:19,812 INFO post_checks: show ip interface brief
+2026-12-05 00:54:19,925 INFO post_checks: show interfaces status
+2026-12-05 00:54:20,029 INFO post_checks: show interfaces counters errors
+2026-12-05 00:54:20,153 INFO post_checks: show vlan brief
+2026-12-05 00:54:20,247 INFO post_checks: show etherchannel summary
+2026-12-05 00:54:20,350 INFO post_checks: show spanning-tree summary
+2026-12-05 00:54:20,464 INFO post_checks: show ip route
+2026-12-05 00:54:20,557 INFO post_checks: show ip ospf neighbor
+2026-12-05 00:54:20,660 INFO post_checks: show ip bgp summary
+2026-12-05 00:54:20,764 INFO post_checks: show standby brief
+2026-12-05 00:54:20,867 INFO post_checks: show vrrp brief
+2026-12-05 00:54:20,960 INFO post_checks: show environment all
+2026-12-05 00:54:21,064 INFO post_checks: show logging
+2026-12-05 00:54:21,158 INFO post_checks: show running-config
+2026-12-05 00:54:22,021 INFO post_checks: show startup-config
+2026-12-05 00:54:22,127 INFO Target IOS running and committed; review operational pre/post differences

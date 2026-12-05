@@ -1,0 +1,30 @@
+2026-12-05 00:05:27,562 INFO Connecting to 172.27.100.102
+2026-12-05 00:05:27,572 INFO Connected (version 2.0, client Cisco-1.25)
+2026-12-05 00:05:28,713 INFO Authentication (password) successful!
+2026-12-05 00:05:29,077 INFO Running IOS-XE: 16.12.05b | Target IOS-XE: 16.12.14
+2026-12-05 00:05:29,078 INFO pre_checks: show clock
+2026-12-05 00:05:29,171 INFO pre_checks: show version
+2026-12-05 00:05:29,289 INFO pre_checks: show inventory
+2026-12-05 00:05:29,383 INFO pre_checks: show switch
+2026-12-05 00:05:29,476 INFO pre_checks: show boot
+2026-12-05 00:05:29,570 INFO pre_checks: show install summary
+2026-12-05 00:05:37,724 INFO pre_checks: dir flash:
+2026-12-05 00:05:37,869 INFO pre_checks: show ip interface brief
+2026-12-05 00:05:37,973 INFO pre_checks: show interfaces status
+2026-12-05 00:05:38,078 INFO pre_checks: show interfaces counters errors
+2026-12-05 00:05:38,193 INFO pre_checks: show vlan brief
+2026-12-05 00:05:38,287 INFO pre_checks: show etherchannel summary
+2026-12-05 00:05:38,401 INFO pre_checks: show spanning-tree summary
+2026-12-05 00:05:38,516 INFO pre_checks: show ip route
+2026-12-05 00:05:38,609 INFO pre_checks: show ip ospf neighbor
+2026-12-05 00:05:38,714 INFO pre_checks: show ip bgp summary
+2026-12-05 00:05:38,818 INFO pre_checks: show standby brief
+2026-12-05 00:05:38,922 INFO pre_checks: show vrrp brief
+2026-12-05 00:05:39,016 INFO pre_checks: show environment all
+2026-12-05 00:05:39,121 INFO pre_checks: show logging
+2026-12-05 00:05:39,215 INFO pre_checks: show running-config
+2026-12-05 00:05:40,103 INFO pre_checks: show startup-config
+2026-12-05 00:05:40,208 INFO ========== IOS IMAGE AVAILABILITY CHECK ==========
+2026-12-05 00:05:40,209 INFO Required image: flash:cat3k_caa-universalk9.16.12.14.SPA.bin
+2026-12-05 00:05:40,357 ERROR IMAGE NOT AVAILABLE IN FLASH: cat3k_caa-universalk9.16.12.14.SPA.bin
+2026-12-05 00:05:40,357 ERROR Activity stopped / manual review required: Copy the target IOS image to flash: and rerun the script. No upgrade or reboot performed.
