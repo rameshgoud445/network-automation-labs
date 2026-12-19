@@ -13,7 +13,7 @@ from netmiko import ConnectHandler
 # Dedicated lab switch credentials. Do not publish to GitHub.
 device = {
     "device_type": "cisco_xe",
-    "host": "172.27.100.102",
+    "host": "172.27.100.100",
     "username": "admin",
     "password": "cisco123",
     "secret": "cisco123",
